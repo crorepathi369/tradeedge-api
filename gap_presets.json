@@ -40,23 +40,23 @@
     "tradingMode": "paper"
   },
   "HighConviction": {
-    "minGap": 3,
-    "maxGap": 6,
-    "maxChangePct": 9,
-    "slType": "pct",
-    "slPct": 9,
-    "tpType": "pct",
-    "tpPct": 9,
-    "holdDays": 9,
-    "maxSignalsDay": 0,
-    "minSignalsGate": 0,
-    "wrThreshold": 0,
-    "pnlThreshold": 0,
     "capitalPerTrade": 200000,
-    "rankingMode": "expectancy",
     "direction": "long",
     "fromDate": "2025-12-08",
+    "holdDays": 9,
+    "maxChangePct": 0,
+    "maxGap": 6,
+    "maxSignalsDay": 0,
+    "minGap": 3,
+    "minSignalsGate": 0,
+    "pnlThreshold": 0,
+    "rankingMode": "expectancy",
+    "slPct": 9,
+    "slType": "pct",
     "toDate": "2026-12-08",
-    "tradingMode": "paper"
+    "tpPct": 10,
+    "tpType": "pct",
+    "tradingMode": "paper",
+    "wrThreshold": 0
   }
 }
