@@ -1,5 +1,5 @@
 {
-  "minGap": 3,
+  "minGap": 2,
   "maxGap": 6,
   "maxChangePct": 9,
   "slType": "pct",
@@ -11,11 +11,11 @@
   "minSignalsGate": 0,
   "wrThreshold": 0,
   "pnlThreshold": 0,
-  "capitalPerTrade": 60000,
+  "capitalPerTrade": 100000,
   "rankingMode": "expectancy",
   "direction": "long",
   "fromDate": "2025-12-08",
   "toDate": "2026-12-08",
   "tradingMode": "paper",
-  "_syncedAt": "2026-12-08 12:38:28"
+  "_syncedAt": "2026-12-08 12:45:18"
 }
