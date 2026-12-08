@@ -18,5 +18,25 @@
     "tpType": "pct",
     "tradingMode": "paper",
     "wrThreshold": 0
+  },
+  "HighExpectancy": {
+    "minGap": 2,
+    "maxGap": 3,
+    "maxChangePct": 3,
+    "slType": "pct",
+    "slPct": 8,
+    "tpType": "pct",
+    "tpPct": 9,
+    "holdDays": 9,
+    "maxSignalsDay": 1,
+    "minSignalsGate": 0,
+    "wrThreshold": 0,
+    "pnlThreshold": 0,
+    "capitalPerTrade": 200000,
+    "rankingMode": "expectancy",
+    "direction": "long",
+    "fromDate": "2025-12-08",
+    "toDate": "2026-12-08",
+    "tradingMode": "paper"
   }
 }
